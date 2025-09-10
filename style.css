@@ -1,0 +1,430 @@
+body, h1, h2, p, ul, li, input, select, textarea, button {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* บอดี้รวมๆ */
+body {
+  font-family:"Prompt", sans-serif;
+  background:#1c1c28;
+  color:#f5f5f5;
+  line-height:1.6;
+}
+
+.container {
+  max-width:1100px;
+  margin:auto;
+  padding:25px;
+}
+
+.section-inner {
+  margin:0 auto;
+  padding:0 25px;
+  text-align:center;
+}
+
+/* แถบเมนู */
+.navbar {
+  background:#2a2a3d;
+  padding:16px 0;
+  box-shadow:0 3px 12px rgba(0,0,0,0.4);
+}
+
+.nav-container {
+  max-width:1100px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:0 25px;
+}
+
+.logo {
+  font-size:24px;
+  font-weight:900;
+  color:#ffde59;
+}
+
+.nav-links {
+  list-style:none;
+  display:flex;
+  gap:22px;
+}
+
+.nav-links a {
+  text-decoration:none;
+  color:#fefefe;
+  transition:0.25s;
+  padding:8px 14px;
+  border-radius:12px;
+  font-weight:500;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background:#ff9f1c;
+  color:#1b1b2e;
+}
+
+/* แถบสวยๆ */
+.header { 
+  text-align:center; 
+  padding:70px 20px; 
+  background: linear-gradient(145deg,#3b3b5d,#0d0d1f);
+  color:#fdfdfd; 
+  border-bottom:5px solid #ffde59;
+  box-shadow: inset 0 -6px 20px rgba(0,0,0,0.45);
+  border-radius:0 0 35px 35px;
+}
+
+.header h1 {
+  font-size:3.8rem;
+  margin-bottom:12px;
+  color:#ffd95a;
+  text-shadow:0 3px 10px rgba(0,0,0,0.5);
+}
+
+.header p {
+  font-size:1.9rem;
+  margin-bottom:28px;
+  color:#ffffff;
+  text-shadow:0 2px 5px rgba(0,0,0,0.35);
+}
+
+/* ปุ่มในแถบสวยๆด้านบน */
+.btn-hero {
+  margin-top:25px;
+  display:inline-block;
+  padding:18px 45px;
+  font-size:1.8rem;
+  font-weight:700;
+  text-decoration:none;
+  border-radius:30px;
+  background:#ffd95a;  
+  color:#1b1b2e;       
+  border:2px solid #ffde59;
+  box-shadow:0 7px 18px rgba(0,0,0,0.4);
+  transition:all 0.35s ease;
+  cursor:pointer;
+}
+
+.btn-hero:hover {
+  background:#ff6700;
+  color:#fefefe;
+  border-color:#ffde59;
+  transform:translateY(-4px) scale(1.03);
+}
+
+/* กล่องชื่อหัวข้อต่างๆ */
+.container h2 {
+  color:#1b1b2e;
+  margin-top:35px;
+  margin-bottom:25px;
+  font-size:2.1rem;
+  display:inline-block;
+  padding:8px 16px;
+  border-left:6px solid #ff9f1c;
+  border-radius:12px;
+  background:#e0e6f0;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* บริการต่างๆของบริษัท */
+.job-list {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:28px;
+  margin-top:45px;
+  justify-items:center;
+}
+
+.job-item {
+  background:#e0e6f0;
+  padding:32px;
+  color: #282828;
+  border-radius:20px;
+  border:1px solid #b0b8c8;
+  box-shadow:0 7px 22px rgba(0,0,0,0.12);
+  text-align:center;
+  transition:transform 0.35s, box-shadow 0.35s;
+}
+
+.job-item:hover {
+  transform:translateY(-6px);
+  box-shadow:0 12px 28px rgba(0,0,0,0.18);
+}
+
+.job-icon {
+  font-size:46px;
+  margin-bottom:14px;
+  color:#ff9f1c;
+}
+
+.job-desc {
+  margin:14px 0;
+  color:#1b1b2e;
+}
+
+.job-item ul {
+  text-align:left;
+  margin:16px 0;
+  padding-left:24px;
+  color:#1b1b2e;
+}
+
+/* รูปผลงานต่างๆ */
+.portfolio-slider {
+  position:relative;
+  height:700px;
+  width:100%;
+  max-width:1000px;
+  margin:45px auto;
+  overflow:hidden;
+  border-radius:25px;
+  box-shadow:0 7px 25px rgba(0,0,0,0.18);
+}
+
+.portfolio-slider .slide {
+  display:none;
+  text-align:center;
+}
+
+.portfolio-slider img {
+  width:100%;
+  height:700px;
+  object-fit:cover;
+  border-radius:25px;
+  border:1px solid #b0b8c8;
+}
+
+.portfolio-slider p {
+  margin:12px 0;
+  font-weight:bold;
+  font-size:1.15rem;
+  color:#1b1b2e;
+}
+
+.portfolio-slider .prev,
+.portfolio-slider .next {
+  cursor:pointer;
+  position:absolute;
+  top:50%;
+  width:60px;
+  height:60px;
+  color:#fefefe;
+  font-weight:bold;
+  font-size:2rem;
+  border-radius:50%;
+  background:#ff9f1c;
+  border:none;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 5px 15px rgba(0,0,0,0.35);
+  transform:translateY(-50%);
+  transition: all 0.35s ease;
+  z-index:10;
+}
+
+.portfolio-slider .prev:hover,
+.portfolio-slider .next:hover {
+  background:#ff6700;
+  transform:translateY(-50%) scale(1.12);
+}
+
+.portfolio-slider .prev { left:25px; }
+.portfolio-slider .next { right:25px; }
+
+/* กรอบข้อความ */
+.highlights {
+  max-width:900px;
+  margin:28px auto;
+  padding:12px 28px 32px;
+  background:#dfe6f2;
+  color: #000;
+  border-radius:18px;
+  box-shadow:0 7px 20px rgba(0,0,0,0.12);
+  text-align:left;
+}
+
+.highlights ul {
+  list-style:disc;
+  padding-left:28px;
+}
+
+.highlights h2 {
+  padding-left:28px;
+}
+
+.highlights li {
+  margin-bottom:14px;
+  font-size:1.15rem;
+  color:#1b1b2e;
+  line-height:1.6;
+}
+
+/* แบบฟอร์ม */
+form {
+  background:#e6ebf2;
+  padding:38px;
+  border-radius:20px;
+  border:1px solid #b0b8c8;
+  box-shadow:0 7px 22px rgba(0,0,0,0.12);
+  margin-top:32px;
+}
+
+.form-group {
+  margin-bottom:22px;
+}
+
+label {
+  display:block;
+  margin-bottom:10px;
+  font-weight:bold;
+  color:#1b1b2e;
+}
+
+input[type=text],
+input[type=number],
+input[type=date],
+select,
+textarea {
+  width:100%;
+  padding:16px;
+  border:1px solid #a0a8b0;
+  border-radius:10px;
+}
+
+textarea { resize:vertical; }
+
+input[type=submit],
+.btn-submit {
+  background:#ff9f1c;
+  color:#fefefe;
+  border:none;
+  padding:20px 35px;
+  border-radius:20px;
+  cursor:pointer;
+  font-weight:bold;
+  transition:0.35s;
+  box-shadow:0 7px 18px rgba(0,0,0,0.25);
+  font-size: large;
+}
+
+input[type=submit]:hover,
+.btn-submit:hover {
+  background:#ff6700;
+  transform:translateY(-3px);
+  box-shadow:0 9px 25px rgba(0,0,0,0.35);
+}
+
+/* สมาชิกทีม */
+.team-members {
+  display:flex;
+  flex-wrap:wrap;
+  gap:24px;
+}
+
+.team-members .member {
+  background:#e0e6f2;
+  color: #000;
+  flex:1 1 calc(33% - 24px);
+  border-radius:20px;
+  border:1px solid #b0b8c8;
+  box-shadow:0 7px 22px rgba(0,0,0,0.12);
+  text-align:center;
+  padding:55px;
+  transition:transform 0.35s, box-shadow 0.35s;
+}
+
+.team-members .member:hover {
+  transform:translateY(-6px);
+  box-shadow:0 14px 28px rgba(0,0,0,0.18);
+}
+
+.team-members img {
+  width:150px;
+  height:150px;
+  border-radius:25%;
+  object-fit:cover;
+  margin-bottom:22px;
+}
+
+/* ปุ่ม */
+.btn {
+  display:inline-block;
+  background:#6f6f6f;
+  color:#fefefe;
+  padding:14px 30px;
+  border-radius:12px;
+  font-weight:bold;
+  text-decoration:none;
+  transition:all 0.35s;
+  margin-top:12px;
+  box-shadow:0 5px 18px rgba(0,0,0,0.18);
+}
+
+.btn:hover {
+  background:#4b4b4b;
+  transform:translateY(-2px);
+  box-shadow:0 7px 22px rgba(0,0,0,0.25);
+}
+
+.btn2 {
+  display:inline-block;
+  background:#81c226;
+  color:#faf8f8;
+  padding:14px 30px;
+  border-radius:12px;
+  font-weight:bold;
+  text-decoration:none;
+  transition:all 0.35s;
+  margin-top:12px;
+  box-shadow:0 5px 18px rgba(0,0,0,0.18);
+}
+
+.btn2:hover {
+  background:#5f9e07;
+  transform:translateY(-2px);
+  box-shadow:0 7px 22px rgba(0,0,0,0.25);
+}
+
+.btn3 {
+  display:inline-block;
+  background:#3e83d8;
+  color:#faf8f8;
+  padding:14px 30px;
+  border-radius:12px;
+  font-weight:bold;
+  text-decoration:none;
+  transition:all 0.35s;
+  margin-top:12px;
+  box-shadow:0 5px 18px rgba(0,0,0,0.18);
+}
+
+.btn3:hover {
+  background:#1c61b5;
+  transform:translateY(-2px);
+  box-shadow:0 7px 22px rgba(0,0,0,0.25);
+}
+
+/* รูปคอร์สเดี่ยว */
+.course-img {
+  width:100%;
+  max-width:400px;
+  display:block;
+  margin:22px auto;
+  border-radius:14px;
+  box-shadow:0 6px 12px rgba(0,0,0,0.25);
+}
+
+/* ข้างล่าง */
+footer {
+  background:#111111;
+  color:#cccccc;
+  text-align:center;
+  padding:22px 0;
+  font-size:14px;
+  margin-top:45px;
+}

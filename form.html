@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DONG-HUB Official</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+
+    <!-- แถบเมนู -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">DONG-HUB</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">หน้าแรก</a></li>
+                <li><a href="about.html">เกี่ยวกับ</a></li>
+                <li><a href="course.html">คอร์สเรียน</a></li>
+                <li><a href="contact.html">ติดต่อ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h2>สมัครงาน</h2>
+        <form name="registration" onsubmit="return formValidation()" enctype="multipart/form-data">
+            <!-- เลือกตำแหน่งงาน -->
+            
+            <div class="form-group">
+                <label for="job">ตำแหน่งงานที่สมัคร</label>
+                <select id="job" name="job">
+                    <option value="">เลือกตำแหน่ง</option>
+
+                    <optgroup label="🎵 ดนตรี & เสียง">
+                        <option value="producer">Music Producer – โปรดิวเซอร์เพลง</option>
+                        <option value="engineer">Sound Engineer – วิศวกรเสียง</option>
+                    </optgroup>
+
+                    <optgroup label="🎬 มัลติมีเดีย">
+                        <option value="designer">Graphic / Motion Designer – นักออกแบบกราฟิก & โมชัน</option>
+                        <option value="editor">Video Editor – ตัดต่อวิดีโอ & MV</option>
+                    </optgroup>
+
+                    <optgroup label="📢 การตลาด & การจัดการ">
+                        <option value="marketing">Digital Marketing – การตลาดออนไลน์</option>
+                        <option value="creator">Content Creator – คอนเทนต์ครีเอเตอร์</option>
+                        <option value="manager">Artist Manager – ผู้จัดการดูแลศิลปิน</option>
+                    </optgroup>
+                </select>
+
+            </div>
+
+            <!-- กรอกชื่อ -->
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="fname">First Name</label>
+                    <input type="text" id="fname" name="fname" placeholder="ชื่อ...">
+                </div>
+                <div class="form-group">
+                    <label for="lname">Last Name</label>
+                    <input type="text" id="lname" name="lname" placeholder="นามสกุล...">
+                </div>
+            </div>
+
+            <!-- เลือกวันเกิด -->
+            <div class="form-group">
+                <label for="birthdate">วันเกิด</label>
+                <input type="date" id="birthdate" name="birthdate">
+            </div>
+
+            <!-- กรอกอีเมล -->
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="text" id="email" name="email" placeholder="example@email.com">
+            </div>
+
+            <!-- มือถือ -->
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" name="phone" placeholder="เบอร์มือถือ 10 หลัก">
+            </div>
+
+            <!-- การศึกษา -->
+            <div class="form-group">
+                <label for="Education">ระดับการศึกษา</label>
+                <select id="Education" name="Education">
+                    <option value="">เลือกระดับการศึกษา</option>
+                    <option value="secondary">มัธยมศึกษา</option>
+                    <option value="vocational">ปวช.</option>
+                    <option value="diploma">ปวส.</option>
+                    <option value="bachelor">ปริญญาตรี</option>
+                    <option value="master">ปริญญาโท</option>
+                    <option value="doctorate">ปริญญาเอก</option>
+                    <option value="other">อื่นๆ</option>
+                </select>
+            </div>
+
+            <!-- เพศ -->
+            <div class="form-group">
+                <label for="gender">เพศ</label>
+                <select id="gender" name="gender">
+                    <option value="">เลือกเพศ</option>
+                    <option value="male">ชาย</option>
+                    <option value="female">หญิง</option>
+                    <option value="other">อื่น ๆ</option>
+                </select>
+            </div>
+
+            <!-- เผื่อๆไว้ก่อน -->
+            <label>คุณชื่อชอบในการกินแมวหรือไม่:</label>
+            <input type="radio" name="cat" value="like"> ชอบกินแมวมาก<br>
+            <input type="radio" name="cat" value="normal"> เฉยๆนะ<br>
+            <input type="radio" name="cat" value="dontlike"> ผมไม่ชอบกินแมว<br><br>
+
+            <!-- ที่อยู่ -->
+            <div class="form-group">
+                <label for="subject">Address</label>
+                <textarea id="subject" name="subject" placeholder="บ้าน/เลขที่/ซอย/ถนน" style="height:100px"></textarea>
+            </div>
+
+            <!-- ประสบการณ์ -->
+            <div class="form-group">
+                <label for="experience">ประสบการณ์ทำงาน (ปี)</label>
+                <input type="number" id="experience" name="experience" min="0" placeholder="จำนวนปี">
+            </div>
+
+            <!-- สกิล -->
+            <div class="form-group">
+                <label for="skills">ทักษะ / ความสามารถพิเศษ</label>
+                <textarea id="skills" name="skills" placeholder="เช่น เล่นดนตรี, อัดเพลง, Photoshop..."
+                    style="height:80px"></textarea>
+            </div>
+
+            <!-- ปุ่ม Submit -->
+            <div style="text-align:center; margin-top:20px;">
+                <input type="submit" value="ส่งใบสมัคร" class="btn-hero">
+            </div>
+        </form>
+    </div>
+    <footer>
+       <p>© 2025 DONG-HUB. All Rights Reserved.</p>
+    </footer>
+
+    <script src="form.js"></script>
+</body>
+
+</html>

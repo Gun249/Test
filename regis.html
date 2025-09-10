@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DONG-HUB Official</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+<!-- แถบข้างบน -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">DONG-HUB</div>
+    <ul class="nav-links">
+      <li><a href="index.html">หน้าแรก</a></li>
+      <li><a href="about.html">เกี่ยวกับ</a></li>
+      <li><a href="course.html"class="active">คอร์สเรียน</a></li>
+      <li><a href="contact.html">ติดต่อ</a></li>
+      <!-- <li><a href="apply.html">สมัครงาน</a></li> -->
+    </ul>
+  </div>
+</nav>
+
+<!-- ช่องบอกข้อมูลที่อยู่อีเมลต่างๆ  -->
+<div class="container">
+<div class="highlights">
+<h2>ลงทะเบียนเรียนคอร์สนี้</h2>
+  <form id="regisForm">
+  <div class="form-group">
+    <label for="name">ชื่อ</label>
+    <input type="text" id="name" name="name" placeholder="กรอกชื่อของคุณ">
+  </div>
+
+  <div class="form-group">
+    <label for="email">อีเมล</label>
+    <input type="text" id="email" name="email" placeholder="example@email.com">
+  </div>
+
+  <div class="form-group">
+  <label for="courseName">คอร์สที่สมัคร</label>
+  <input type="text" id="courseName" name="courseName" readonly>
+</div>
+<input type="hidden" id="course" name="course">
+
+
+  <div class="form-group">
+    <label for="payment">ช่องทางชำระเงิน</label>
+    <select id="payment" name="payment">
+      <option value="">-- เลือกวิธีชำระ --</option>
+      <option value="bank">โอนธนาคาร</option>
+      <option value="card">บัตรเครดิต/เดบิต</option>
+      <option value="promptpay">PromptPay</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="message">ข้อความเพิ่มเติม</label>
+    <textarea id="message" name="message" placeholder="ใส่รายละเอียดเพิ่มเติม..." style="height:100px"></textarea>
+  </div>
+
+  <div class="form-group">
+    <input type="checkbox" id="agree" name="agree">
+    <label for="agree">ฉันยอมรับเงื่อนไขและนโยบายของคอร์ส</label>
+  </div>
+
+  <div style="text-align:center; margin-top:20px;">
+    <button type="submit" class="btn-submit">สมัครเรียน</button>
+  </div>
+</form>
+</div>
+</div>
+
+<!-- แถบข้างล่าง -->
+<footer>
+  <p>© 2025 DONG-HUB. All Rights Reserved.</p>
+</footer>
+
+<script src="regis.js"></script>
+</body>
+</html>
